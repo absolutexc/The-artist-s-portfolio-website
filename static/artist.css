@@ -1,0 +1,748 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --mainColor: white;
+    --textColor: black;
+    --themeChanger: url(../images/darkThemeChanger.png);
+    --langChanger: url(../images/ChangeLangWhite.png);
+}
+
+.themeChanger:checked~* {
+    --mainColor: #111111;
+    --textColor: white;
+    --themeChanger: url(../images/whiteThemeChanger.png);
+    --langChanger: url(../images/ChangeLangDark.png);
+}
+
+/* inputs */
+
+.themeChanger {
+    display: none;
+}
+
+.langChanger {
+    display: none;
+}
+
+/* labels */
+
+.lightToDark {
+    width: 100px;
+    height: 60px;
+    background-image: var(--themeChanger);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.engToRus {
+    width: 60px;
+    height: 60px;
+    background-image: var(--langChanger);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Noto Serif", serif;
+    width: 100%;
+    margin: 0 auto;
+    background-color: var(--mainColor);
+}
+
+body:has(.themeChanger:checked) {
+    --textColor: white;
+    --mainColor: #111111;
+}
+
+.main__section {
+    scroll-margin-top: 20vh;
+}
+
+/* header */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 auto;
+    height: 18vh;
+    background-color: var(--mainColor);
+    width: 80%;
+}
+
+.top {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+}
+
+.logo {
+    grid-column: 2;
+    justify-self: center;
+    white-space: nowrap;
+    color: var(--textColor);
+}
+
+.header__imgs {
+    grid-column: 3;
+    justify-self: end;
+    display: flex;
+    gap: 10px;
+}
+
+.poloska {
+    width: 100%;
+    min-height: 1px;
+    background: var(--textColor);
+    margin: 0;
+}
+
+.main-nav {
+    width: 100%;
+}
+
+.list-nav {
+    list-style: none;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.nav__item {
+    font-size: 18px;
+    text-decoration: none;
+    position: relative;
+    color: var(--textColor);
+}
+
+.nav__item::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 0.8px;
+    bottom: -3px;
+    left: 50%;
+    background-color: var(--textColor);
+    transition: width 0.5s ease, left 0.5s ease;
+}
+
+.nav__item:hover::after {
+    width: 100%;
+    left: 0;
+}
+
+/* back to top button */
+
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+.back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.back-to-top:hover {
+    opacity: 1;
+    transform: scale(1.2);
+    background-color: var(--textColor);
+    color: var(--mainColor);
+}
+
+/* section my-photo */
+
+.my-photos {
+    height: 100vh;
+    width: 80%;
+    margin: 0 10% 0 10%;
+}
+
+.stroke {
+    padding-top: 12px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.photo-img {
+    width: 30%;
+    gap: 10px;
+}
+
+/* section bio */
+
+.bio {
+    height: 100vh;
+    display: flex;
+    width: 80%;
+    margin: 0 10% 0 10%;
+}
+
+.info-img {
+    width: 50%;
+    height: 70%;
+}
+
+.info-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0 0 0 3%;
+    max-height: 70%;
+}
+
+.info-block__h2 {
+    font-size: 56px;
+    margin: 0;
+    font-weight: 400;
+    color: var(--textColor);
+}
+
+.info-block__p {
+    font-size: 18px;
+    color: var(--textColor);
+}
+
+.info-block__a:hover {
+    background-color: var(--textColor);
+    color: var(--mainColor);
+}
+
+/* section exhibitions */
+
+.exhibitions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 80%;
+    margin: 0 10% 0 10%;
+}
+
+.exhibitions__h1 {
+    font-size: 45px;
+    margin: 0 0 5% 0;
+    color: var(--textColor);
+}
+
+.event {
+    display: flex;
+    justify-content: space-around;
+    margin: 3% 0 3% 0;
+}
+
+.event:nth-child(odd) {
+    flex-direction: row-reverse;
+}
+
+.event-img {
+    width: 85%;
+    height: 250px;
+}
+
+.event__p {
+    padding: 0 0 0 3%;
+    font-size: 30px;
+    color: var(--textColor);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.event:nth-child(odd)>.event__p {
+    padding: 0 3% 0 0;
+    text-align: right;
+}
+
+.event__figure {
+    margin: 0;
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    color: var(--textColor);
+}
+
+.event:nth-child(odd)>.event__figure {
+    align-items: flex-end;
+    text-align: right;
+}
+
+.event__figcaption {
+    margin-top: 2%;
+}
+
+/* section contacts-geo */
+
+.contacts-geo {
+    width: 100%;
+    height: 80vh;
+    width: 80%;
+    margin: 0 10% 0 10%;
+}
+
+.geo__title {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+.geo__h3 {
+    font-size: 35px;
+    color: var(--textColor);
+}
+
+.geo__maps {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.location-norway {
+    width: 50%;
+    height: 500px;
+    margin: 0 1% 1% 0;
+}
+
+.location-russia {
+    width: 50%;
+    height: 500px;
+    margin: 0 0 1% 1%;
+}
+
+.country-link {
+    font-size: 35px;
+    text-decoration: none;
+    position: relative;
+    color: var(--textColor);
+}
+
+.country-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -3px;
+    left: 50%;
+    background-color: var(--textColor);
+    transition: width 0.5s ease, left 0.5s ease;
+}
+
+.country-link:hover::after {
+    width: 100%;
+    left: 0;
+}
+
+/* section footer */
+
+footer {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 0;
+}
+
+.social {
+    width: 42px;
+    height: 42px;
+    opacity: 0.6;
+    transition: opacity 0.5s;
+}
+
+.social:hover {
+    opacity: 1.5;
+}
+
+/* медиазапросы */
+
+/* Планшеты и большие телефоны (до 1024px) */
+@media screen and (max-width: 1024px) {
+    header {
+        width: 90%;
+        height: auto;
+        min-height: 18vh;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .lightToDark {
+        width: 70px;
+        height: 45px;
+    }
+
+    .engToRus {
+        width: 45px;
+        height: 45px;
+    }
+
+    .bio {
+        height: auto;
+        min-height: 100vh;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .info-img {
+        width: 80%;
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    .info-block {
+        padding: 20px 0;
+        max-height: none;
+    }
+
+    .info-block__h2 {
+        font-size: 42px;
+    }
+
+    .info-block__p {
+        font-size: 16px;
+    }
+
+    .exhibitions__h1 {
+        font-size: 36px;
+    }
+
+    .event__p {
+        font-size: 24px;
+    }
+
+    .contacts-geo {
+        height: auto;
+        min-height: 60vh;
+    }
+
+    .geo__h3,
+    .country-link {
+        font-size: 28px;
+    }
+}
+
+/* Планшеты (до 768px) */
+@media screen and (max-width: 768px) {
+    header {
+        width: 95%;
+    }
+
+    .top {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
+    }
+
+    .logo {
+        grid-column: 1;
+        font-size: 20px;
+        white-space: normal;
+        text-align: center;
+        margin: 10px 0;
+    }
+
+    .header__imgs {
+        grid-column: 1;
+        justify-self: center;
+        margin-bottom: 10px;
+    }
+
+    .list-nav {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 0;
+    }
+
+    .list-nav__item {
+        margin: 5px;
+    }
+
+    .nav__item {
+        font-size: 16px;
+    }
+
+    .my-photos {
+        height: auto;
+        min-height: 50vh;
+        margin: 20px 5%;
+        width: 90%;
+    }
+
+    .stroke {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .photo-img {
+        width: 45%;
+    }
+
+    .event {
+        flex-direction: column !important;
+        align-items: center;
+    }
+
+    .event__p {
+        font-size: 20px;
+        padding: 20px 0 !important;
+        text-align: center !important;
+    }
+
+    .event__figure {
+        align-items: center !important;
+        text-align: center !important;
+    }
+
+    .event-img {
+        width: 100%;
+        height: auto;
+        max-height: 250px;
+        object-fit: cover;
+    }
+
+    .geo__maps {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .location-norway,
+    .location-russia {
+        width: 100%;
+        height: 350px;
+        margin: 0;
+    }
+
+    .geo__h3,
+    .country-link {
+        font-size: 24px;
+        text-align: center;
+    }
+}
+
+/* Мобильные телефоны (до 480px) */
+@media screen and (max-width: 480px) {
+    .logo {
+        font-size: 18px;
+    }
+
+    .lightToDark {
+        width: 50px;
+        height: 35px;
+    }
+
+    .engToRus {
+        width: 35px;
+        height: 35px;
+    }
+
+    .list-nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .list-nav__item {
+        margin: 3px 0;
+    }
+
+    .photo-img {
+        width: 100%;
+    }
+
+    .info-img {
+        width: 100%;
+    }
+
+    .info-block__h2 {
+        font-size: 32px;
+    }
+
+    .info-block__p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .exhibitions__h1 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .event__p {
+        font-size: 18px;
+    }
+
+    .event__figcaption {
+        font-size: 14px;
+    }
+
+    .geo__h3 {
+        font-size: 20px;
+    }
+
+    .country-link {
+        font-size: 20px;
+        display: inline-block;
+        margin: 5px 0;
+    }
+
+    .geo__title {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .back-to-top {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+        bottom: 20px;
+        right: 20px;
+    }
+}
+
+/* Для очень маленьких телефонов */
+@media screen and (max-width: 320px) {
+    .logo {
+        font-size: 16px;
+    }
+
+    .lightToDark {
+        width: 40px;
+        height: 30px;
+    }
+
+    .engToRus {
+        width: 30px;
+        height: 30px;
+    }
+
+    .info-block__h2 {
+        font-size: 28px;
+    }
+
+    .info-block__p {
+        font-size: 16px;
+    }
+}
+
+
+@media screen and (max-width: 600px) {
+    header {
+        height: auto;
+        min-height: auto;
+    }
+
+    .logo {
+        font-size: 18px;
+        white-space: normal;
+        text-align: left;
+        max-width: 70%;
+        /* Чтобы не наезжало на иконки */
+    }
+
+    .top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+    }
+
+    .header__imgs {
+        position: static;
+        width: auto;
+    }
+
+    /* Меню превращаем в выпадающее */
+    .main-nav {
+        position: relative;
+        width: 100%;
+    }
+
+    .list-nav {
+        display: none;
+        /* Скрыто по умолчанию */
+        flex-direction: column;
+        align-items: center;
+        background-color: var(--mainColor);
+        padding: 10px 0;
+        margin: 0;
+        border-top: 1px solid var(--textColor);
+    }
+
+    /* Кнопка-бургер */
+    .menu-toggle {
+        display: block;
+        width: 30px;
+        height: 30px;
+        position: relative;
+        cursor: pointer;
+    }
+
+    .menu-toggle span,
+    .menu-toggle span::before,
+    .menu-toggle span::after {
+        content: '';
+        display: block;
+        width: 30px;
+        height: 3px;
+        background-color: var(--textColor);
+        position: absolute;
+        transition: 0.3s;
+    }
+
+    .menu-toggle span {
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    .menu-toggle span::before {
+        top: -10px;
+    }
+
+    .menu-toggle span::after {
+        bottom: -10px;
+    }
+
+    /* Показываем меню при клике (нужен JS) */
+    .main-nav.active .list-nav {
+        display: flex;
+    }
+}
+
+/* Иконки делаем меньше */
+@media screen and (max-width: 480px) {
+    .lightToDark {
+        width: 40px;
+        height: 30px;
+    }
+
+    .engToRus {
+        width: 30px;
+        height: 30px;
+    }
+}

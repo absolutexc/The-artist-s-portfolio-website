@@ -1,0 +1,639 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --mainColor: white;
+    --textColor: black;
+    --themeChanger: url(../images/darkThemeChanger.png);
+    --langChanger: url(../images/ChangeLangWhite.png);
+}
+
+.themeChanger:checked~* {
+    --mainColor: #111111;
+    --textColor: white;
+    --themeChanger: url(../images/whiteThemeChanger.png);
+    --langChanger: url(../images/ChangeLangDark.png);
+}
+
+/* inputs */
+
+.themeChanger {
+    display: none;
+}
+
+.langChanger {
+    display: none;
+}
+
+/* labels */
+
+.lightToDark {
+    width: 100px;
+    height: 60px;
+    background-image: var(--themeChanger);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.engToRus {
+    width: 60px;
+    height: 60px;
+    background-image: var(--langChanger);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Noto Serif", serif;
+    width: 100%;
+    margin: 0 auto;
+    background-color: var(--mainColor);
+}
+
+body:has(.themeChanger:checked) {
+    --textColor: white;
+    --mainColor: #111111;
+}
+
+.main__section {
+    scroll-margin-top: 18vh;
+}
+
+/* header */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 auto;
+    height: 18vh;
+    background-color: var(--mainColor);
+    width: 80%;
+}
+
+.top {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+}
+
+.logo {
+    grid-column: 2;
+    justify-self: center;
+    white-space: nowrap;
+    color: var(--textColor);
+}
+
+.header__imgs {
+    grid-column: 3;
+    justify-self: end;
+    display: flex;
+    gap: 10px;
+}
+
+.poloska {
+    width: 100%;
+    min-height: 1px;
+    background: var(--textColor);
+    margin: 0;
+}
+
+.main-nav {
+    width: 100%;
+}
+
+.list-nav {
+    list-style: none;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.nav__item {
+    font-size: 18px;
+    text-decoration: none;
+    position: relative;
+    color: var(--textColor);
+}
+
+.nav__item::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 0.8px;
+    bottom: -3px;
+    left: 50%;
+    background-color: var(--textColor);
+    transition: width 0.5s ease, left 0.5s ease;
+}
+
+.nav__item:hover::after {
+    width: 100%;
+    left: 0;
+}
+
+/* back to top button */
+
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+.back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.back-to-top:hover {
+    opacity: 1;
+    transform: scale(1.2);
+    background-color: var(--textColor);
+    color: var(--mainColor);
+}
+
+/* section gallery */
+
+.gallery {
+    width: 80%;
+    margin: 0 10% 10% 10%;
+}
+
+.gallery_stroke_item {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.item__image {
+    margin-bottom: 1%;
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.item__figure {
+    margin: 2% 0 0 0;
+}
+
+.item__figure:nth-child(even) {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: right;
+}
+
+.item__figcaption {
+    color: var(--textColor);
+}
+
+.item-figcaption__p {
+    font-style: italic;
+    margin: 0;
+}
+
+/* section to order */
+
+.to-order {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 80%;
+    margin: 0 10% 0 10%;
+}
+
+.to-order__h2 {
+    margin: 0 0 5% 0;
+    font-size: 35px;
+    color: var(--textColor);
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+}
+
+.user {
+    display: flex;
+    justify-content: space-between;
+}
+
+.user-info {
+    list-style: none;
+    padding: 0;
+}
+
+.user-info__item {
+    display: flex;
+    flex-direction: column;
+}
+
+.user-info__label,
+.user-info__input {
+    font-size: 25px;
+    margin-bottom: 4%;
+    color: var(--textColor);
+}
+
+.address-date {
+    list-style: none;
+}
+
+.delivery {
+    display: flex;
+    justify-content: space-between;
+}
+
+.delivery__title {
+    font-size: 25px;
+    color: var(--textColor);
+}
+
+.delivery-info {
+    padding: 0;
+}
+
+.delivery-info__item {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    color: var(--textColor);
+}
+
+.comment-payment {
+    display: flex;
+    justify-content: space-between;
+}
+
+.select__title {
+    font-size: 25px;
+    color: var(--textColor);
+}
+
+.button-div {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.submit-button {
+    font-size: 20px;
+    width: 20%;
+}
+
+/* section footer */
+
+footer {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 0;
+}
+
+.social {
+    width: 42px;
+    height: 42px;
+    opacity: 0.6;
+    transition: opacity 0.5s;
+}
+
+.social:hover {
+    opacity: 1.5;
+}
+
+/* медиазапросы */
+
+/* Ноутбук (до 1024px) */
+@media screen and (max-width: 1024px) {
+    header {
+        width: 90%;
+        height: auto;
+        min-height: 18vh;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .lightToDark {
+        width: 70px;
+        height: 45px;
+    }
+
+    .engToRus {
+        width: 45px;
+        height: 45px;
+    }
+
+    .to-order {
+        height: auto;
+        min-height: 100vh;
+    }
+
+    .to-order__h2 {
+        font-size: 28px;
+        text-align: center;
+        margin: 20px 0;
+    }
+
+    .form {
+        width: 90%;
+    }
+
+    .user-info__label,
+    .user-info__input,
+    .delivery__title,
+    .select__title {
+        font-size: 20px;
+    }
+}
+
+/* Планшеты (до 768px) */
+@media screen and (max-width: 768px) {
+    header {
+        width: 95%;
+    }
+
+    .top {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
+    }
+
+    .logo {
+        grid-column: 1;
+        font-size: 20px;
+        white-space: normal;
+        text-align: center;
+        margin: 10px 0;
+    }
+
+    .header__imgs {
+        grid-column: 1;
+        justify-self: center;
+        margin-bottom: 10px;
+    }
+
+    .list-nav {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 0;
+    }
+
+    .list-nav__item {
+        margin: 5px;
+    }
+
+    .nav__item {
+        font-size: 16px;
+    }
+
+    .gallery {
+        width: 90%;
+        margin: 0 5% 10% 5%;
+    }
+
+    .gallery_stroke_item {
+        flex-direction: column;
+    }
+
+    .item__figure {
+        margin: 20px 0;
+        text-align: center !important;
+        align-items: center !important;
+    }
+
+    .item__image {
+        width: 100%;
+        height: auto;
+    }
+
+    .user {
+        flex-direction: column;
+    }
+
+    .user-info,
+    .address-date {
+        width: 100%;
+        padding: 0;
+    }
+
+    .delivery {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .comment-payment {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .comment textarea {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .payment select {
+        width: 100%;
+        padding: 10px;
+        font-size: 16px;
+    }
+
+    .submit-button {
+        width: 50%;
+        padding: 10px;
+        margin: 20px 0;
+    }
+}
+
+/* Мобильные телефоны (до 425px) */
+@media screen and (max-width: 425px) {
+    .logo {
+        font-size: 18px;
+    }
+
+    .lightToDark {
+        width: 50px;
+        height: 35px;
+    }
+
+    .engToRus {
+        width: 35px;
+        height: 35px;
+    }
+
+    .list-nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .list-nav__item {
+        margin: 3px 0;
+    }
+
+    .to-order__h2 {
+        font-size: 22px;
+    }
+
+    .user-info__label,
+    .user-info__input,
+    .delivery__title,
+    .select__title {
+        font-size: 18px;
+    }
+
+    .user-info__input {
+        padding: 8px;
+        font-size: 16px;
+    }
+
+    .delivery-info__item {
+        font-size: 16px;
+    }
+
+    .submit-button {
+        width: 80%;
+        font-size: 18px;
+    }
+
+    .back-to-top {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+        bottom: 20px;
+        right: 20px;
+    }
+}
+
+/* Мобильные телефоны (до 375px) */
+@media screen and (max-width: 375px) {
+    .logo {
+        font-size: 16px;
+    }
+
+    .lightToDark {
+        width: 40px;
+        height: 30px;
+    }
+
+    .engToRus {
+        width: 30px;
+        height: 30px;
+    }
+
+    .to-order__h2 {
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    header {
+        height: auto;
+        min-height: auto;
+    }
+
+    .logo {
+        font-size: 18px;
+        white-space: normal;
+        text-align: left;
+        max-width: 70%;
+    }
+
+    .top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+    }
+
+    .header__imgs {
+        position: static;
+        width: auto;
+    }
+
+    .main-nav {
+        position: relative;
+        width: 100%;
+    }
+
+    .list-nav {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        background-color: var(--mainColor);
+        padding: 10px 0;
+        margin: 0;
+        border-top: 1px solid var(--textColor);
+    }
+
+    .menu-toggle {
+        display: block;
+        width: 30px;
+        height: 30px;
+        position: relative;
+        cursor: pointer;
+    }
+
+    .menu-toggle span,
+    .menu-toggle span::before,
+    .menu-toggle span::after {
+        content: '';
+        display: block;
+        width: 30px;
+        height: 3px;
+        background-color: var(--textColor);
+        position: absolute;
+        transition: 0.3s;
+    }
+
+    .menu-toggle span {
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    .menu-toggle span::before {
+        top: -10px;
+    }
+
+    .menu-toggle span::after {
+        bottom: -10px;
+    }
+
+    .main-nav.active .list-nav {
+        display: flex;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .lightToDark {
+        width: 40px;
+        height: 30px;
+    }
+
+    .engToRus {
+        width: 30px;
+        height: 30px;
+    }
+}
