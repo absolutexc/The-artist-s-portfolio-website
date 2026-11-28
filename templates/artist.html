@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../static/artist.css">
+    <link rel="shortcut icon" href="../images/shortcut icon.png" />
+    <title>My Bio</title>
+</head>
+
+<body>
+    <input type="checkbox" id="theme" class="themeChanger">
+    <!-- <input type="checkbox" id="lang" class="langChanger"> -->
+    <header class="header">
+        <div class="header__div top">
+            <h1 class="header__h1 logo">Elias «Finnrider» Johansen</h1>
+            <div class="header__imgs controls">
+                <label for="theme" class="lightToDark"></label>
+                <!-- <label for="lang" class="engToRus"></label> -->
+            </div>
+        </div>
+        <div class="header__div poloska"></div>
+        <nav class="header__nav main-nav">
+            <ul class="main-nav__list list-nav">
+                <li class="list-nav__item"><a class="nav__item" href="../templates/index.html#about-me">home page</a>
+                </li>
+                <li class="list-nav__item"><a class="nav__item" href="#bio">bio</a></li>
+                <li class="list-nav__item"><a class="nav__item" href="#exhibitions">exhibitions</a></li>
+                <li class="list-nav__item"><a class="nav__item" href="#contacts-geo">contacts & geo</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="main">
+        <button class="back-to-top" id="scrollToTop" onclick="scrollToTop()">↑</button>
+        <section class="main__section my-photos" id="#">
+            <div class="stroke">
+                <img src="../images/bio1.jpg" alt="pic1" class="section__img photo-img">
+                <img src="../images/bio2.jpg" alt="pic2" class="section__img photo-img">
+                <img src="../images/bio3.jpg" alt="pic3" class="section__img photo-img">
+            </div>
+        </section>
+        <section class="main__section bio" id="bio">
+            <img src="../images/bio4.png" alt="artist" class="info-img">
+            <div class="info-block">
+                <h2 class="info-block__h2">Elias Johansen</h2>
+                <p class="info-block__p">
+                    I was born into the family of a Norwegian sailor and a Russian artist. The first paints were given
+                    to me by my mother when I was five years old, and since then I have not parted with brushes. <br>
+                    <br>
+                    Today I am a landscape painter working in the genre of northern realism with elements of magical
+                    realism. My main technique is oil on canvas, often using texture pastes to convey the texture of
+                    ice, snow, and rocks. In recent years, I have been experimenting with watercolor and mixed media,
+                    adding sand, charcoal and wax to my work. <br>
+                    <br>
+                    I spend most of the year on expeditions: from the Lofoten Islands to Taimyr, from Iceland to
+                    Chukotka. My projects are about people who have chosen to live in an extreme climate, about
+                    disappearing landscapes and about silence, which is almost impossible to find outside the Arctic
+                    Circle. Each painting is born from hundreds of full-scale sketches made in the open air in all
+                    weather conditions. <br>
+                    <br>
+                    I live alternately in Troms and Murmansk. When I'm not writing, I'm preparing canvases, making new
+                    paints, or going on my next expedition.
+                </p>
+            </div>
+        </section>
+        <section class="main__section exhibitions" id="exhibitions">
+            <h1 class="exhibitions__h1">PERSONAL EXHIBITIONS</h1>
+            <div class="event">
+                <figure class="event__figure">
+                    <img src="../images/nordart.jpg" alt="event1" class="event-img">
+                    <figcaption class="event__figcaption">Event: "Silence in the lens", 2024 <br> "NordArt" Gallery<br>
+                        Berlin, Germany
+                    </figcaption>
+                </figure>
+                <p class="event__p">
+                    30 paintings based on sketches painted during the winter in Svalbard. For the first time,
+                    experimental work using infrared pigments that change hue under different lighting conditions is
+                    presented.
+                </p>
+            </div>
+            <div class="event">
+                <figure class="event__figure">
+                    <img src="../images/havet.jpg" alt="event2" class="event-img">
+                    <figcaption class="event__figcaption">Event: "Witnesses of the ice", 2023 <br> Havet Cultural Center
+                        <br> Bergen, Norway
+                    </figcaption>
+                </figure>
+                <p class="event__p">
+                    A series of portraits of polar explorers, meteorologists and scientists working in isolation. Each
+                    photo is accompanied by a personal diary text of the hero.
+                </p>
+            </div>
+            <div class="event">
+                <figure class="event__figure">
+                    <img src="../images/museum.jpg" alt="event3" class="event-img">
+                    <figcaption class="event__figcaption">Event: "Finnrider: A Polar Explorer's Diary", 2022 <br> Museum
+                        of the Arctic and
+                        Antarctic
+                        <br> St. Petersburg, Russia
+                    </figcaption>
+                </figure>
+                <p class="event__p">
+                    A retrospective of the first five years of the expeditions. More than 80 works, including rare
+                    footage from personal archives and the audio installation "Voices of Ice".
+                </p>
+            </div>
+            <div class="event">
+                <figure class="event__figure">
+                    <img src="../images/landi.jpg" alt="event4" class="event-img">
+                    <figcaption class="event__figcaption">Event: "The silence of the Fjords", 2021 <br> Light&Ice
+                        Gallery <br> Oslo, Norway
+                    </figcaption>
+                </figure>
+                <p class="event__p">
+                    A black-and-white series shot on a medium-format Hasselblad camera during hiking expeditions on the
+                    Lofoten Islands.
+                </p>
+            </div>
+            <div class="event">
+                <figure class="event__figure">
+                    <img src="../images/tundra.jpg" alt="event5" class="event-img">
+                    <figcaption class="event__figcaption">Event: "Polar Night", 2020 <br> Tundra Art Space <br>
+                        Murmansk, Russia</figcaption>
+                </figure>
+                <p class="event__p">
+                    An experimental exhibition in total darkness: photographs printed on reflective paper were shown
+                    only under the light of visitors' flashlights.
+                </p>
+            </div>
+            <div class="event">
+                <figure class="event__figure">
+                    <img src="../images/fotogra.jpg" alt="event6" class="event-img">
+                    <figcaption class="event__figcaption">Event: "The North is inside", 2019 <br> Fotografika Gallery
+                        <br> Stockholm, Sweden
+                    </figcaption>
+                </figure>
+                <p class="event__p">
+                    Debut solo exhibition. A series of minimalistic landscapes of the Kola Peninsula.
+                </p>
+            </div>
+        </section>
+        <section class="main__section contacts-geo" id="contacts-geo">
+            <div class="geo__title">
+                <h3 class="geo__h3">You can find me in <a class="country-link"
+                        href="https://maps.app.goo.gl/UaGwdqpPdxRa6CbDA">Norway</a> and <a class="country-link"
+                        href="https://maps.app.goo.gl/QjWixj8w2bXvDVCg8">Russia</a></h3>
+            </div>
+            <div class="geo__maps">
+                <iframe class="location-norway"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d398882.3454569999!2d10.006055107849608!3d59.862126692092524!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46416f0046e6cc17%3A0xe7b6c05b263a4354!2zRHJvbm5pbmcgRXVmZW1pYXMgZ2F0ZSAxNiwwMTkxIE9zbG8s0J3QvtGA0LLQtdCz0LjRjw!5e0!3m2!1sru!2sru!4v1771428410796!5m2!1sru!2sru"
+                    style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <iframe class="location-russia"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d101580.92084455301!2d37.452493483319756!3d55.75399741784137!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46b54be5faae1edd%3A0x5c251916daae9990!2z0J7RhNC40YE!5e0!3m2!1sru!2sru!4v1771428525715!5m2!1sru!2sru"
+                    style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+        </section>
+    </main>
+    <footer class="footer">
+        <a href="https://web.telegram.org/" target="_blank" class="footer__a"><img class="footer__img social"
+                alt="telegram" src="../images/Telegram.png"></a>
+    </footer>
+    <script src="../script/script.js"></script>
+</body>
+
+</html>

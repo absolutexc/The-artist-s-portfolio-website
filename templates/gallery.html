@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../static/gallery.css">
+    <link rel="shortcut icon" href="../images/shortcut icon.png" />
+    <title>My Gallery</title>
+</head>
+
+<body>
+    <input type="checkbox" id="theme" class="themeChanger">
+    <!-- <input type="checkbox" id="lang" class="langChanger"> -->
+    <header class="header">
+        <div class="header__div top">
+            <h1 class="header__h1 logo">Elias «Finnrider» Johansen</h1>
+            <div class="header__imgs controls">
+                <label for="theme" class="lightToDark"></label>
+                <!-- <label for="lang" class="engToRus"></label> -->
+            </div>
+        </div>
+        <div class="header__div poloska"></div>
+        <nav class="header__nav main-nav">
+            <ul class="main-nav__list list-nav">
+                <li class="list-nav__item"><a class="nav__item" href="../templates/index.html#portfolio">home page</a>
+                </li>
+                <li class="list-nav__item"><a class="nav__item" href="#gallery">gallery</a></li>
+                <li class="list-nav__item"><a class="nav__item" href="#to-order">to order</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="main">
+        <button class="back-to-top" id="scrollToTop" onclick="scrollToTop()">↑</button>
+        <section class="main__section gallery" id="gallery">
+            <div class="gallery_stroke_item">
+                <figure class="item__figure">
+                    <img src="../images/image 4.png" alt="gallery stroke 1" class="item__image">
+                    <figcaption class="item__figcaption">
+                        <p class="item-figcaption__p">"The fjord breathes fog"</p>Gallery: Nordnorsk Kunstmuseum
+                    </figcaption>
+                </figure>
+                <figure class="item__figure">
+                    <img src="../images/image 6.png" alt="gallery stroke 1" class="item__image">
+                    <figcaption class="item__figcaption">
+                        <p class="item-figcaption__p">"The ship goes to sea"</p>Gallery: NordArt Gallery
+                    </figcaption>
+                </figure>
+            </div>
+            <div class="gallery_stroke_item">
+                <figure class="item__figure">
+                    <img src="../images/image 7.jpg" alt="gallery stroke 2" class="item__image">
+                    <figcaption class="item__figcaption">
+                        <p class="item-figcaption__p">"The peak we haven't reached"</p>Gallery: The Nordic Watercolour
+                        Museum
+                    </figcaption>
+                </figure>
+                <figure class="item__figure">
+                    <img src="../images/image 1.png" alt="gallery stroke 2" class="item__image">
+                    <figcaption class="item__figcaption">
+                        <p class="item-figcaption__p">"Rocky shore"</p>Gallery: KaviarFactory
+                    </figcaption>
+                </figure>
+            </div>
+            <div class="gallery_stroke_item">
+                <figure class="item__figure">
+                    <img src="../images/image 8.jpg" alt="gallery stroke 3" class="item__image">
+                    <figcaption class="item__figcaption">
+                        <p class="item-figcaption__p">"The snow that has not been stepped on"</p>Gallery: Galleri F 15
+                    </figcaption>
+                </figure>
+                <figure class="item__figure">
+                    <img src="../images/image 9.jpg" alt="gallery stroke 3" class="item__image">
+                    <figcaption class="item__figcaption">
+                        <p class="item-figcaption__p">"The last ray before the night"</p>Gallery: Museum of the Arctic
+                        and
+                        Antarctic
+                    </figcaption>
+                </figure>
+            </div>
+            <div class="gallery_stroke_item">
+                <figure class="item__figure">
+                    <img src="../images/image 10.jpg" alt="gallery stroke 4" class="item__image">
+                    <figcaption class="item__figcaption">
+                        <p class="item-figcaption__p">«"Winter evening at the fjord"</p>Gallery: Tundra Art Space
+                    </figcaption>
+                </figure>
+                <figure class="item__figure">
+                    <img src="../images/image 11.jpg" alt="gallery stroke 4" class="item__image">
+                    <figcaption class="item__figcaption">
+                        <p class="item-figcaption__p">"The rocks remember the first ice"</p>Gallery: Fotografika Gallery
+                    </figcaption>
+                </figure>
+            </div>
+            <div class="gallery_stroke_item">
+                <figure class="item__figure">
+                    <img src="../images/image 12.jpg" alt="gallery stroke 5" class="item__image">
+                    <figcaption class="item__figcaption">
+                        <p class="item-figcaption__p">"The Norwegian Sea"</p>Gallery: Magic Ice Bar Bergen
+                    </figcaption>
+                </figure>
+                <figure class="item__figure">
+                    <img src="../images/image 13.jpg" alt="gallery stroke 5" class="item__image">
+                    <figcaption class="item__figcaption">
+                        <p class="item-figcaption__p">"Northern Lights over the sleeping fjord"</p>Gallery: The
+                        Glasblower At Vikten
+                    </figcaption>
+                </figure>
+            </div>
+            <div class="gallery_stroke_item">
+                <figure class="item__figure">
+                    <img src="../images/image 14.jpg" alt="gallery stroke 6" class="item__image">
+                    <figcaption class="item__figcaption">
+                        <p class="item-figcaption__p">"Where the sea meets the sky"</p>Gallery: Dmg Gallery
+                    </figcaption>
+                </figure>
+                <figure class="item__figure">
+                    <img src="../images/image 15.jpg" alt="gallery stroke 6" class="item__image">
+                    <figcaption class="item__figcaption">
+                        <p class="item-figcaption__p">"Clouds that never melt"</p>Gallery: Heni-Unstad Cultural Center
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+        <section class="main__section to-order" id="to-order">
+            <h2 class="to-order__h2">Fill out the order form to purchase a copy of any of my paintings.</h2>
+            <form class="form">
+                <div class="user">
+                    <ul class="user-info">
+                        <li class="user-info__item">
+                            <label class="user-info__label" for="name">Your name</label>
+                            <input class="user-info__input" type="text" name="name" id="name"
+                                placeholder="Enter your email">
+                        </li>
+                        <li class="user-info__item">
+                            <label class="user-info__label" for="email">E-mail</label>
+                            <input class="user-info__input" type="email" id="email" placeholder="Enter your e-mail">
+                        </li>
+                    </ul>
+                    <ul class="address-date">
+                        <li class="user-info__item">
+                            <label class="user-info__label" for="address">Your address</label>
+                            <input class="user-info__input" type="text" name="" id="address"
+                                placeholder="Enter your address">
+                        </li>
+                        <li class="user-info__item">
+                            <label class="user-info__label" for="date">Delievery time</label>
+                            <input class="user-info__input" type="date" name="" id="date">
+                        </li>
+                    </ul>
+                </div>
+                <div class="delivery">
+                    <ul class="delivery-info">
+                        <h3 class="delivery__title">Delievery method</h3>
+                        <li class="delivery-info__item">
+                            <label for="courier">Courier</label>
+                            <input type="radio" id="courier">
+                        </li>
+                        <li class="delivery-info__item">
+                            <label for="sam">Pickup</label>
+                            <input type="radio" id="sam">
+                        </li>
+                        <li class="delivery-info__item">
+                            <label for="mail">By mail</label>
+                            <input type="radio" id="mail">
+                        </li>
+                    </ul>
+                    <ul class="delivery-info">
+                        <h3 class="delivery__title">Additional services</h3>
+                        <li class="delivery-info__item">
+                            <label for="dop1">Fast courier</label>
+                            <input type="checkbox" name="" id="dop1">
+                        </li>
+                        <li class="delivery-info__item">
+                            <label for="dop2">Movers</label>
+                            <input type="checkbox" name="" id="dop2">
+                        </li>
+                        <li class="delivery-info__item">
+                            <label for="dop3">Extra protection</label>
+                            <input type="checkbox" name="" id="dop3">
+                        </li>
+                    </ul>
+                </div>
+                <div class="comment-payment">
+                    <div class="comment">
+                        <h3 class="select__title">Leave us a comment</h3>
+                        <textarea name="" id="comment" cols="30" rows="10" placeholder="Your comment"></textarea>
+                    </div>
+                    <div class="payment">
+                        <h3 class="select__title">Payment method</h3>
+                        <select name="" id="">
+                            <option>Online</option>
+                            <option>In cash upon receipt</option>
+                            <option>By card upon receipt</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="button-div">
+                    <button type="submit" action="https://yandex.ru" class="submit-button">
+                        Done!
+                    </button>
+                </div>
+            </form>
+        </section>
+    </main>
+    <footer class="footer">
+        <a href="https://web.telegram.org/" target="_blank" class="footer__a"><img class="footer__img social"
+                alt="telegram" src="../images/Telegram.png"></a>
+    </footer>
+    <script src="../script/script.js"></script>
+</body>
+
+</html>
