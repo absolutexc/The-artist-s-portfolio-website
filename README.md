@@ -17,4 +17,4 @@
 
 ### Демонстрация
 
-![Предпросмотр сайта]()
+![Предпросмотр сайта](https://github.com/absolutexc/The-artist-s-portfolio-website/blob/main/preview3.png?raw=true)
